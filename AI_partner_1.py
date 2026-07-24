@@ -97,7 +97,7 @@ st.set_page_config(
 st.title("AI智能伴侣")
 
 #logo
-st.logo("入门学习/resource/logo.png")
+st.logo("resource/logo.png")
 
 #系统提示词
 system_prompt = """
